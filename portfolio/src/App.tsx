@@ -10,7 +10,6 @@ import {
   THEME_PRESETS,
   PortfolioTheme,
 } from "./context/PortfolioContext";
-import CircuitTraceCursor from "./components/CircuitTraceCursor";
 
 // Client Components (Clean Single-Page Architecture)
 import { Navbar } from "./components/Navbar/Navbar";
@@ -401,7 +400,6 @@ export default function App() {
     <PortfolioProvider>
       <>
         <CircuitBackgroundCanvas />
-        <CircuitTraceCursor />
         <PortfolioApp />
       </>
     </PortfolioProvider>
